@@ -6,28 +6,28 @@ Custom firmware for the **Waveshare ESP32-S3-Touch-AMOLED-2.06** smartwatch deve
 
 **Download:** [`S3Watch_flash_v1.1.0-beta.bin`](S3Watch_flash_v1.1.0-beta.bin). It is a full image: flash it at address **0x0**.
 
-- **New fast UI (beta, opt-in).**
+- ⚡ **New fast UI (beta, opt-in).**
   - A new interface engine draws only what changed, in 16-line bands straight to the display. Swipes and lists are noticeably smoother.
   - Turn it on in **Settings → Screen → New UI beta**. The watch restarts into the new UI.
   - To go back: **Settings → Classic UI** in the new UI.
   - **Safe:** if the new UI ever crashes, the watch turns it off by itself and boots the classic UI next time.
-- **Always-On Display (AOD).** A dim watch face that updates once a minute, with burn-in protection. Set it up in **Settings → Screen**:
+- 🕒 **Always-On Display (AOD).** A dim watch face that updates once a minute, with burn-in protection. Set it up in **Settings → Screen**:
   - brightness: 5 / 10 / 20 / 30 %;
   - **wake on tap**, which can be turned off so that only the PWR button wakes the watch.
-- **Night mode.** The whole interface in red: Off / On / Auto (22:00–07:00).
-- **Better battery life.**
+- 🌙 **Night mode.** The whole interface in red: Off / On / Auto (22:00–07:00).
+- 🔋 **Better battery life.**
   - With the screen off, the processor really sleeps: no more constant polling, and the PWR button wakes it by interrupt.
   - A battery log is written to `/sdcard/batlog.txt` every 10 minutes and on every screen on/off.
-- **Fixes.**
+- 🛠️ **Fixes.**
   - Time is no longer reset on every boot.
   - The year is correct.
   - The PWR wake-up press no longer acts as "Back".
   - Brightness and colors are always restored after AOD.
-- **Calendar** now highlights today. **Stopwatch** has laps. **Settings** in the new UI can set the date and time.
+- 📅 **Calendar** now highlights today. **Stopwatch** has laps. **Settings** in the new UI can set the date and time.
 
-> ⚠️ This is a **beta**. The classic UI stays the default and is unchanged. Please report problems in Issues, with a serial log if possible.
+> 🧪 This is a **beta**. The classic UI stays the default and is unchanged. Please report problems in Issues, with a serial log if possible.
 
-## Screenshots
+## 📸 Screenshots
 
 <details>
 <summary>Show screenshots</summary>
@@ -55,14 +55,14 @@ Custom firmware for the **Waveshare ESP32-S3-Touch-AMOLED-2.06** smartwatch deve
 
 ## ✨ Features
 
-- Custom smartwatch interface: classic (LVGL) and new fast UI (beta)
-- Touchscreen and AMOLED display support
-- Wi-Fi with automatic connection to saved networks, NTP time sync
-- Apps: Calculator, Recorder, Files, Calendar, Stopwatch
-- Control Center: Silence, Flashlight, Battery, Wi-Fi, Settings
-- Always-On Display and night (red) mode
-- Custom wallpapers and wallpaper conversion tool
-- Power saving: deep idle with the screen off, battery log on SD
+- 🎨 Custom smartwatch interface: classic (LVGL) and new fast UI (beta)
+- 👆 Touchscreen and AMOLED display support
+- 📶 Wi-Fi with automatic connection to saved networks, NTP time sync
+- 🧮 Apps: Calculator, Recorder, Files, Calendar, Stopwatch
+- 🎛️ Control Center: Silence, Flashlight, Battery, Wi-Fi, Settings
+- 🌙 Always-On Display and night (red) mode
+- 🖼️ Custom wallpapers and wallpaper conversion tool
+- 🔋 Power saving: deep idle with the screen off, battery log on SD
 
 ## 📱 Supported device
 
