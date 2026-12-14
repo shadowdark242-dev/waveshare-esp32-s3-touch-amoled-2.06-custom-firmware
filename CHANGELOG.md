@@ -9,7 +9,7 @@ All notable changes to this firmware will be documented here.
 ## v1.1.0-beta
 
 - Firmware file: `S3Watch_flash_v1.1.0-beta.bin` (full image, flash at 0x0).
-- New fast UI (beta, opt-in): Settings → Screen → New UI beta. Falls back to the classic UI after a crash.
+- New fast UI (beta) is on by default. Classic UI: Settings → Classic UI (back: Settings → Screen → New UI beta). Falls back to the classic UI automatically after a crash.
 - Always-On Display with burn-in protection, adjustable brightness and optional wake on tap.
 - Night (red) mode: Off / On / Auto 22:00–07:00.
 - Battery: real light sleep with the screen off, PWR wake by interrupt, battery log `/sdcard/batlog.txt`.

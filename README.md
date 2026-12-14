@@ -6,10 +6,10 @@ Custom firmware for the **Waveshare ESP32-S3-Touch-AMOLED-2.06** smartwatch deve
 
 **Download:** [`S3Watch_flash_v1.1.0-beta.bin`](S3Watch_flash_v1.1.0-beta.bin). It is a full image: flash it at address **0x0**.
 
-- ⚡ **New fast UI (beta, opt-in).**
+- ⚡ **New fast UI (beta, on by default).**
   - A new interface engine draws only what changed, in 16-line bands straight to the display. Swipes and lists are noticeably smoother.
-  - Turn it on in **Settings → Screen → New UI beta**. The watch restarts into the new UI.
-  - To go back: **Settings → Classic UI** in the new UI.
+  - It is enabled out of the box: after flashing, the watch starts straight into the new UI.
+  - To switch to the classic (LVGL) UI: **Settings → Classic UI** in the new UI. To come back: **Settings → Screen → New UI beta** in the classic UI. The watch restarts after each switch.
   - **Safe:** if the new UI ever crashes, the watch turns it off by itself and boots the classic UI next time.
 - 🕒 **Always-On Display (AOD).** A dim watch face that updates once a minute, with burn-in protection. Set it up in **Settings → Screen**:
   - brightness: 5 / 10 / 20 / 30 %;
@@ -25,7 +25,7 @@ Custom firmware for the **Waveshare ESP32-S3-Touch-AMOLED-2.06** smartwatch deve
   - Brightness and colors are always restored after AOD.
 - 📅 **Calendar** now highlights today. **Stopwatch** has laps. **Settings** in the new UI can set the date and time.
 
-> 🧪 This is a **beta**. The classic UI stays the default and is unchanged. Please report problems in Issues, with a serial log if possible.
+> 🧪 This is a **beta**. The new UI is the default in this beta; the classic UI is unchanged and one tap away. Please report problems in Issues, with a serial log if possible.
 
 ## 📸 Screenshots
 
