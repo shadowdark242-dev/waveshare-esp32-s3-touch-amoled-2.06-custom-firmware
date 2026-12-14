@@ -43,13 +43,13 @@ Custom firmware for the **Waveshare ESP32-S3-Touch-AMOLED-2.06** smartwatch deve
 <details>
 <summary>Show screenshots</summary>
 
-### New UI: watch face, Control Center, apps and settings
+### New UI (v1.2.0-beta)
 
-![New UI screens](images/new-ui-screens.png)
+![New UI](images/new-ui-screens.png)
 
-### New UI: more screens
+### Classic UI (v1.0.1 / Settings → Classic UI)
 
-![New UI preview](images/new-ui-preview.png)
+![Classic UI](images/classic-ui-screens.png)
 
 </details>
 
