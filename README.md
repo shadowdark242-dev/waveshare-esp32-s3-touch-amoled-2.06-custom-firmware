@@ -12,6 +12,7 @@ Custom firmware for the **Waveshare ESP32-S3-Touch-AMOLED-2.06** smartwatch deve
   - Up to **~1 MB/s**.
   - File names are shortened to 8.3 automatically (e.g. `mysong20.wav`), because the watch reads short names only.
   - Exit with **PWR** or **Restart**; the watch also leaves by itself after 15 minutes without use.
+- 🕐 **Sync time button** in the Wi-Fi screen of the new UI (time over the internet, as in the classic UI).
 - 🔋 **Much better battery life with the screen off.** The audio bus and both codecs stayed powered after the startup sound and kept the chip from sleeping. Now the audio is parked when idle: the chip sleeps **~99%** of the time with the screen off. Recording is never interrupted, even with the screen off.
 
 ### Also in this beta (from v1.1.0-beta)
