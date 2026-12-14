@@ -23,6 +23,15 @@ All notable changes to this firmware will be documented here.
 - Fixes: time no longer reset on boot, correct year, PWR wake no longer acts as Back, brightness/colors restored after AOD.
 - Calendar highlights today, Stopwatch laps, date & time settings in the new UI.
 
+## v1.0.1 (stable)
+
+- Firmware file: `S3Watch_flash_v1.0.1.bin` (full image, flash at 0x0).
+- The classic v1.0.0 interface with the battery fixes only:
+  - real light sleep with the screen off, no constant polling; PWR wakes the watch by interrupt (with a guard against false wake-ups);
+  - the audio bus and codecs (I2S, ES8311, ES7210) are powered down when idle, so the chip can sleep; recording is not affected;
+  - battery log `/sdcard/batlog.txt`;
+  - time is no longer reset on every boot.
+
 ## v1.0.0
 
 - Initial public firmware release.

@@ -4,7 +4,7 @@ Custom firmware for the **Waveshare ESP32-S3-Touch-AMOLED-2.06** smartwatch deve
 
 ## 🆕 What's new in v1.2.0-beta
 
-**Download:** [`S3Watch_flash_v1.2.0-beta.bin`](S3Watch_flash_v1.2.0-beta.bin). It is a full image: flash it at address **0x0**.
+**Download:** [`S3Watch_flash_v1.2.0-beta.bin`](S3Watch_flash_v1.2.0-beta.bin). It is a full image: flash it at address **0x0**. Prefer the classic interface? Take the stable [`S3Watch_flash_v1.0.1.bin`](S3Watch_flash_v1.0.1.bin).
 
 - 📂 **Wi-Fi file transfer.** Copy files to the SD card from any browser, no cable and no app:
   - **Settings → Wi-Fi transfer**: the watch restarts into transfer mode, joins your Wi-Fi (`/sdcard/wifi.txt`) and shows an address like `192.168.1.23`.
@@ -88,8 +88,10 @@ The firmware is completely **free**.
 
 | File | What it is |
 |---|---|
-| [`S3Watch_flash_v1.2.0-beta.bin`](S3Watch_flash_v1.2.0-beta.bin) | **Latest beta**, full image (this repository) |
-| [Latest release](../../releases/latest) | Stable release `S3Watch_flash.bin` |
+| [`S3Watch_flash_v1.2.0-beta.bin`](S3Watch_flash_v1.2.0-beta.bin) | 🧪 **Latest beta**: new fast UI, AOD, night mode, Wi-Fi file transfer, battery fixes |
+| [`S3Watch_flash_v1.0.1.bin`](S3Watch_flash_v1.0.1.bin) | ✅ **Stable**: the classic v1.0.0 interface with the battery fixes (real sleep with the screen off, PWR wake by interrupt, audio powered down when idle) |
+
+Both are full images: flash at address **0x0**. Not sure which one? Take the **stable** one for everyday use, the **beta** to try the new features.
 
 You do not need the source code to install or use the firmware.
 
