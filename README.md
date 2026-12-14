@@ -2,9 +2,19 @@
 
 Custom firmware for the **Waveshare ESP32-S3-Touch-AMOLED-2.06** smartwatch development board.
 
-## 🆕 What's new in v1.1.0-beta
+## 🆕 What's new in v1.2.0-beta
 
-**Download:** [`S3Watch_flash_v1.1.0-beta.bin`](S3Watch_flash_v1.1.0-beta.bin). It is a full image: flash it at address **0x0**.
+**Download:** [`S3Watch_flash_v1.2.0-beta.bin`](S3Watch_flash_v1.2.0-beta.bin). It is a full image: flash it at address **0x0**.
+
+- 📂 **Wi-Fi file transfer.** Copy files to the SD card from any browser, no cable and no app:
+  - **Settings → Wi-Fi transfer**: the watch restarts into transfer mode, joins your Wi-Fi (`/sdcard/wifi.txt`) and shows an address like `192.168.1.23`.
+  - Open it on a computer or phone in the same network: browse folders, upload several files at once (drag & drop, with progress and speed), download, create folders, delete.
+  - Up to **~1 MB/s**.
+  - File names are shortened to 8.3 automatically (e.g. `mysong20.wav`), because the watch reads short names only.
+  - Exit with **PWR** or **Restart**; the watch also leaves by itself after 15 minutes without use.
+- 🔋 **Much better battery life with the screen off.** The audio bus and both codecs stayed powered after the startup sound and kept the chip from sleeping. Now the audio is parked when idle: the chip sleeps **~99%** of the time with the screen off. Recording is never interrupted, even with the screen off.
+
+### Also in this beta (from v1.1.0-beta)
 
 - ⚡ **New fast UI (beta, on by default).**
   - A new interface engine draws only what changed, in 16-line bands straight to the display. Swipes and lists are noticeably smoother.
@@ -58,6 +68,7 @@ Custom firmware for the **Waveshare ESP32-S3-Touch-AMOLED-2.06** smartwatch deve
 - 🎨 Custom smartwatch interface: classic (LVGL) and new fast UI (beta)
 - 👆 Touchscreen and AMOLED display support
 - 📶 Wi-Fi with automatic connection to saved networks, NTP time sync
+- 📂 Wi-Fi file transfer to the SD card from a browser
 - 🧮 Apps: Calculator, Recorder, Files, Calendar, Stopwatch
 - 🎛️ Control Center: Silence, Flashlight, Battery, Wi-Fi, Settings
 - 🌙 Always-On Display and night (red) mode
@@ -76,7 +87,7 @@ The firmware is completely **free**.
 
 | File | What it is |
 |---|---|
-| [`S3Watch_flash_v1.1.0-beta.bin`](S3Watch_flash_v1.1.0-beta.bin) | **Latest beta**, full image (this repository) |
+| [`S3Watch_flash_v1.2.0-beta.bin`](S3Watch_flash_v1.2.0-beta.bin) | **Latest beta**, full image (this repository) |
 | [Latest release](../../releases/latest) | Stable release `S3Watch_flash.bin` |
 
 You do not need the source code to install or use the firmware.

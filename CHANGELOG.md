@@ -6,6 +6,12 @@ All notable changes to this firmware will be documented here.
 
 - No changes documented yet.
 
+## v1.2.0-beta
+
+- Firmware file: `S3Watch_flash_v1.2.0-beta.bin` (full image, flash at 0x0).
+- Wi-Fi file transfer: Settings → Wi-Fi transfer. Browser file manager for the SD card (upload, download, folders, delete), up to ~1 MB/s, names shortened to 8.3, exits by PWR / Restart / 15 min idle.
+- Battery: audio bus (I2S), ES8311 and ES7210 are powered down when idle and at screen off; they kept the chip awake. Light sleep now ~99% of the time with the screen off. Recording is not affected.
+
 ## v1.1.0-beta
 
 - Firmware file: `S3Watch_flash_v1.1.0-beta.bin` (full image, flash at 0x0).
